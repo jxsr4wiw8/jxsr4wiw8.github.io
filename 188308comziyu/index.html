@@ -1,0 +1,954 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>188308.com子域网_子域导航与域名资讯_子域管理指南</title>
+<meta name="description" content="188308.com子域网是面向站点运营者的子域导航与资讯平台，提供子域规划、解析管理、入口索引与运营指南，助力品牌在多终端高效布局。">
+<meta name="keywords" content="188308.com子域网,子域导航,子域管理,域名资讯,子域解析">
+<meta name="author" content="188308.com子域网">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.188308.com/">
+<meta property="og:title" content="188308.com子域网_子域导航与域名资讯_子域管理指南">
+<meta property="og:description" content="面向站点运营者的子域导航与资讯平台，涵盖子域规划、解析管理、入口索引与运营指南。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "name": "188308.com子域网",
+      "alternateName": "188308.com 子域网",
+      "url": "https://www.188308.com/",
+      "inLanguage": "zh-CN",
+      "description": "面向站点运营者的子域导航与资讯平台，提供子域规划、解析管理与运营指南。"
+    },
+    {
+      "@type": "Organization",
+      "name": "188308.com子域网",
+      "url": "https://www.188308.com/",
+      "description": "专注于子域导航、子域解析与域名运营知识整理的独立站点。"
+    }
+  ]
+}
+</script>
+<style>
+:root{
+  --brand:#1f5eff;
+  --brand-deep:#123a9e;
+  --brand-soft:#e8eeff;
+  --accent:#00b39b;
+  --accent-soft:#e2f7f3;
+  --ink:#1a2033;
+  --ink-2:#3c4560;
+  --ink-3:#6b748c;
+  --line:#dde3f0;
+  --bg:#f6f8fd;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 10px 30px rgba(18,58,158,.08);
+  --shadow-hover:0 16px 40px rgba(18,58,158,.16);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-deep);text-decoration:none}
+a:hover{color:var(--brand)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.container{width:min(1180px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px 0}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:1.12rem;letter-spacing:.4px;color:var(--brand-deep)}
+.logo-mark{
+  width:36px;height:36px;border-radius:10px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  display:grid;place-items:center;color:#fff;font-size:.82rem;font-weight:800;
+}
+.logo span{white-space:nowrap}
+.main-nav ul{display:flex;gap:6px;list-style:none;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:8px 12px;border-radius:999px;color:var(--ink-2);
+  font-size:.94rem;font-weight:500;transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a.active{background:var(--brand-soft);color:var(--brand-deep)}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:#fff;border-radius:10px;
+  width:44px;height:42px;cursor:pointer;align-items:center;justify-content:center;
+}
+.nav-toggle span{display:block;width:20px;height:2px;background:var(--ink);position:relative}
+.nav-toggle span::before,.nav-toggle span::after{
+  content:"";position:absolute;left:0;width:20px;height:2px;background:var(--ink);
+}
+.nav-toggle span::before{top:-6px}
+.nav-toggle span::after{top:6px}
+
+/* hero */
+.hero{
+  padding:64px 0 56px;
+  background:
+    radial-gradient(900px 380px at 88% -10%,rgba(0,179,155,.16),transparent 70%),
+    radial-gradient(760px 420px at 4% 0%,rgba(31,94,255,.16),transparent 65%),
+    var(--bg);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero-tag{
+  display:inline-flex;align-items:center;gap:8px;font-size:.82rem;font-weight:600;
+  color:var(--brand-deep);background:#fff;border:1px solid var(--line);
+  padding:6px 14px;border-radius:999px;margin-bottom:18px;
+}
+.hero-tag i{width:8px;height:8px;border-radius:50%;background:var(--accent);display:block}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.85rem);line-height:1.28;letter-spacing:.5px;margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--brand);position:relative}
+.hero h1 em::after{
+  content:"";position:absolute;left:0;right:0;bottom:2px;height:9px;
+  background:rgba(0,179,155,.22);border-radius:4px;z-index:-1;
+}
+.hero p.lead{color:var(--ink-2);font-size:1.02rem;max-width:56ch;margin-bottom:26px}
+.hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:26px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  padding:12px 24px;border-radius:999px;font-weight:600;font-size:.96rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s,color .18s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 10px 24px rgba(31,94,255,.28)}
+.btn-primary:hover{background:var(--brand-deep);color:#fff;transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-deep);border-color:var(--line)}
+.btn-ghost:hover{border-color:var(--brand);transform:translateY(-2px);box-shadow:var(--shadow)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:26px}
+.hero-stats div strong{display:block;font-size:1.5rem;color:var(--brand-deep);line-height:1.2}
+.hero-stats div span{font-size:.84rem;color:var(--ink-3)}
+.hero-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:22px;box-shadow:var(--shadow);
+}
+.hero-card h2{font-size:1rem;margin-bottom:14px;color:var(--ink)}
+.mini-list{list-style:none;display:grid;gap:10px}
+.mini-list li{
+  display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:10px;
+  background:var(--bg);font-size:.9rem;color:var(--ink-2);transition:background .2s,transform .2s;
+}
+.mini-list li:hover{background:var(--brand-soft);transform:translateX(3px)}
+.dot{width:9px;height:9px;border-radius:3px;background:var(--brand);flex:0 0 auto}
+.dot.g{background:var(--accent)}
+
+/* sections */
+section{padding:64px 0}
+.section-head{margin-bottom:34px;max-width:720px}
+.eyebrow{font-size:.82rem;font-weight:700;letter-spacing:2px;color:var(--accent);text-transform:uppercase;margin-bottom:8px}
+.section-head h2{font-size:clamp(1.4rem,2.8vw,2rem);line-height:1.35;margin-bottom:12px}
+.section-head p{color:var(--ink-3);font-size:.96rem}
+
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:34px;align-items:start}
+.about-text p{color:var(--ink-2);margin-bottom:14px;font-size:.97rem}
+.about-text p strong{color:var(--brand-deep)}
+.about-points{display:grid;grid-template-columns:repeat(2,1fr);gap:14px;margin-top:22px}
+.point{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:16px;transition:box-shadow .2s,transform .2s;
+}
+.point:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.point b{display:block;font-size:.95rem;margin-bottom:4px;color:var(--brand-deep)}
+.point span{font-size:.85rem;color:var(--ink-3)}
+.about-visual{
+  background:linear-gradient(160deg,#fff,var(--brand-soft));
+  border:1px solid var(--line);border-radius:20px;padding:22px;box-shadow:var(--shadow);
+}
+.about-visual figcaption{font-size:.82rem;color:var(--ink-3);margin-top:10px;text-align:center}
+.flow{list-style:none;display:grid;gap:12px}
+.flow li{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;
+  display:flex;gap:12px;align-items:flex-start;font-size:.9rem;color:var(--ink-2);
+}
+.flow li i{
+  width:26px;height:26px;border-radius:8px;background:var(--brand);color:#fff;
+  font-style:normal;font-size:.78rem;font-weight:700;display:grid;place-items:center;flex:0 0 auto;
+}
+
+/* nav cards / directory */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);
+  padding:8px 16px;border-radius:999px;font-size:.88rem;cursor:pointer;
+  transition:all .2s;font-weight:500;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-deep)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,94,255,.24)}
+.dir-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.dir-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px;display:flex;flex-direction:column;gap:10px;
+  transition:transform .2s,box-shadow .2s,border-color .2s;
+}
+.dir-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover);border-color:#c9d6ff}
+.dir-card .badge{
+  align-self:flex-start;font-size:.74rem;font-weight:700;letter-spacing:1px;
+  background:var(--accent-soft);color:#00796b;padding:3px 10px;border-radius:999px;
+}
+.dir-card h3{font-size:1.06rem;line-height:1.4}
+.dir-card p{font-size:.88rem;color:var(--ink-3);flex:1}
+.dir-card .meta{display:flex;align-items:center;justify-content:space-between;font-size:.8rem;color:var(--ink-3);border-top:1px dashed var(--line);padding-top:10px}
+.dir-card.is-hidden{display:none}
+
+/* insights */
+.insight-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:26px}
+.article-list{display:grid;gap:16px}
+.article{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:20px 22px;transition:box-shadow .2s,transform .2s;
+}
+.article:hover{box-shadow:var(--shadow);transform:translateY(-3px)}
+.article h3{font-size:1.05rem;margin-bottom:6px}
+.article p{font-size:.9rem;color:var(--ink-3)}
+.article .tags{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.tag{font-size:.75rem;background:var(--brand-soft);color:var(--brand-deep);padding:3px 10px;border-radius:999px}
+.side-panel{
+  background:linear-gradient(175deg,var(--brand-deep),#0b2566);
+  color:#e6ecff;border-radius:20px;padding:26px;box-shadow:var(--shadow);align-self:start;
+}
+.side-panel h3{font-size:1.08rem;color:#fff;margin-bottom:14px}
+.side-panel ol{padding-left:18px;display:grid;gap:10px;font-size:.9rem;color:#c9d6ff}
+.side-panel ol li::marker{color:var(--accent);font-weight:700}
+.side-panel .hint{margin-top:18px;font-size:.82rem;color:#9fb2e6;border-top:1px solid rgba(255,255,255,.15);padding-top:14px}
+
+/* numbers / features */
+.feature-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+.feature{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:22px 18px;text-align:left;transition:background .2s,transform .2s;
+}
+.feature:hover{background:var(--brand-soft);transform:translateY(-3px)}
+.feature b{display:block;font-size:1.6rem;color:var(--brand);line-height:1.2;margin-bottom:6px}
+.feature span{font-size:.86rem;color:var(--ink-3)}
+
+/* faq */
+.faq{max-width:900px;margin:0 auto;display:grid;gap:12px}
+.faq-item{background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden;transition:border-color .2s}
+.faq-item.open{border-color:var(--brand)}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;cursor:pointer;
+  padding:16px 20px;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;align-items:center;gap:14px;
+}
+.faq-q:hover{color:var(--brand-deep)}
+.faq-q .ico{font-size:1.1rem;color:var(--brand);transition:transform .25s;flex:0 0 auto}
+.faq-item.open .faq-q .ico{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease}
+.faq-a p{padding:0 20px 18px;font-size:.9rem;color:var(--ink-3)}
+
+/* tool / interactive */
+.tool-wrap{
+  display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:stretch;
+}
+.tool-card{
+  background:var(--card);border:1px solid var(--line);border-radius:20px;
+  padding:26px;box-shadow:var(--shadow);
+}
+.tool-card h3{font-size:1.1rem;margin-bottom:6px}
+.tool-card p.sub{font-size:.86rem;color:var(--ink-3);margin-bottom:18px}
+.search-box{display:flex;gap:10px;flex-wrap:wrap}
+.search-box input[type="search"]{
+  flex:1;min-width:180px;padding:12px 16px;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;color:var(--ink);background:#fff;
+  transition:border-color .2s,box-shadow .2s;
+}
+.search-box input[type="search"]:focus{outline:none;border-color:var(--brand);box-shadow:0 0 0 4px rgba(31,94,255,.14)}
+.search-result{margin-top:14px;font-size:.86rem;color:var(--ink-3);min-height:22px}
+.search-result strong{color:var(--brand-deep)}
+.like-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:20px}
+.action-btn{
+  display:inline-flex;align-items:center;gap:8px;padding:10px 18px;border-radius:999px;
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);font-size:.9rem;
+  cursor:pointer;transition:all .2s;font-weight:500;
+}
+.action-btn:hover{border-color:var(--brand);color:var(--brand-deep);transform:translateY(-2px)}
+.action-btn.on{background:var(--brand);border-color:var(--brand);color:#fff;box-shadow:0 8px 18px rgba(31,94,255,.24)}
+.action-btn.fav.on{background:var(--accent);border-color:var(--accent);box-shadow:0 8px 18px rgba(0,179,155,.26)}
+.counter{font-variant-numeric:tabular-nums}
+.tips{
+  background:var(--accent-soft);border:1px dashed #9adfd4;border-radius:14px;
+  padding:18px;font-size:.88rem;color:#00695c;
+}
+.tips b{display:block;margin-bottom:6px;color:#004d40}
+
+/* footer */
+.site-footer{background:#0d1a3d;color:#b9c6e6;padding:52px 0 22px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:28px;margin-bottom:34px}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:12px}
+.site-footer p{font-size:.86rem;line-height:1.8}
+.site-footer ul{list-style:none;display:grid;gap:8px}
+.site-footer a{color:#b9c6e6;font-size:.86rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:18px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:#8297c6}
+.back-top{
+  position:fixed;right:20px;bottom:22px;width:44px;height:44px;border-radius:50%;
+  border:1px solid var(--line);background:#fff;color:var(--brand-deep);cursor:pointer;
+  box-shadow:var(--shadow);display:grid;place-items:center;font-size:1rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:60;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{transform:translateY(-3px)}
+
+/* toast */
+.toast{
+  position:fixed;left:50%;bottom:30px;transform:translateX(-50%) translateY(20px);
+  background:var(--ink);color:#fff;padding:11px 22px;border-radius:999px;
+  font-size:.88rem;box-shadow:0 12px 30px rgba(0,0,0,.22);
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;max-width:86vw;text-align:center;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:30px}
+  .about-grid,.insight-grid,.tool-wrap{grid-template-columns:1fr}
+  .dir-grid{grid-template-columns:repeat(2,1fr)}
+  .feature-grid{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  section{padding:46px 0}
+  .hero{padding:44px 0 40px}
+  .nav-toggle{display:flex}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);display:none;padding:10px 4vw 16px;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:2px}
+  .main-nav a{padding:12px 14px;border-radius:10px}
+  .header-inner{position:relative}
+  .about-points{grid-template-columns:1fr}
+  .dir-grid{grid-template-columns:1fr}
+  .feature-grid{grid-template-columns:1fr 1fr}
+  .hero-stats{gap:18px}
+  .hero-actions .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top" aria-label="188308.com子域网首页">
+      <span class="logo-mark" aria-hidden="true">子域</span>
+      <span>188308.com子域网</span>
+    </a>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于子域</a></li>
+        <li><a href="#directory">子域导航</a></li>
+        <li><a href="#insights">运营观察</a></li>
+        <li><a href="#guide">管理指南</a></li>
+        <li><a href="#tool">互动工具</a></li>
+        <li><a href="#faq">常见问答</a></li>
+      </ul>
+    </nav>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false" aria-controls="mainNav">
+      <span></span>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-tag"><i aria-hidden="true"></i>子域入口索引 · 持续更新</span>
+        <h1 id="heroTitle">188308.com子域网：把<em>子域</em>入口整理成一张清晰的地图</h1>
+        <p class="lead">在同一个主域名之下，子域承担着栏目、区域、活动与终端适配的分工。188308.com子域网以子域导航为核心，记录常用入口结构、解析要点与运营经验，帮助站点管理者少走弯路，让访客更快找到所需内容。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#directory">浏览子域导航</a>
+          <a class="btn btn-ghost" href="#guide">查看管理指南</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>128</strong><span>已收录入口</span></div>
+          <div><strong>24</strong><span>子域分类</span></div>
+          <div><strong>36</strong><span>运营观察文章</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-labelledby="quickTitle">
+        <h2 id="quickTitle">本周子域动态速览</h2>
+        <ul class="mini-list">
+          <li><span class="dot" aria-hidden="true"></span>内容类子域访问占比提升，移动端更明显</li>
+          <li><span class="dot g" aria-hidden="true"></span>区域子域启用统一跳转规则，减少重复收录</li>
+          <li><span class="dot" aria-hidden="true"></span>活动子域上线前建议完成独立站点地图</li>
+          <li><span class="dot g" aria-hidden="true"></span>子域命名统一小写，避免大小写混用歧义</li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" aria-labelledby="aboutTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">About the Domain Map</p>
+        <h2 id="aboutTitle">什么是 188308.com 子域网</h2>
+        <p>子域不止是网址前缀，它决定了内容如何被组织、被索引、被长期维护。我们把分散的子域实践整理成可复用的方法。</p>
+      </div>
+      <div class="about-grid">
+        <div class="about-text">
+          <p><strong>188308.com子域网</strong>是一个围绕子域组织方式展开的资讯与导航站点。它把同一主域名下的不同入口，按用途划分为内容、服务、区域、活动与工具等类别，并对每类子域的命名习惯、跳转逻辑与内容边界进行说明，让管理者在规划初期就能看到全局。</p>
+          <p>子域的价值在于<b>分工清晰</b>。当主站承载品牌与总览，子域可以承接某一垂直栏目或某一地区的具体内容，避免单一路径过长造成的层级混乱。与此同时，子域数量增多也会带来收录分散、权重稀释的问题，因此需要一套稳定的索引机制。子域网正是为此而建。</p>
+          <p>我们更关注长期可维护性。一个好的子域结构，应当在三年后仍然能被新成员看懂：命名有规律，职责有边界，入口有记录。页面中的导航分类、管理指南与观察文章，都围绕这一目标展开，力求让每个子域都有明确归属。</p>
+          <div class="about-points">
+            <div class="point"><b>入口可追溯</b><span>每个子域记录用途与归属分类，避免重复建设。</span></div>
+            <div class="point"><b>命名有规范</b><span>统一小写、语义清晰，降低沟通与解析成本。</span></div>
+            <div class="point"><b>内容有边界</b><span>子域聚焦单一主题，减少与主站内容重叠。</span></div>
+            <div class="point"><b>结构可扩展</b><span>预留新增分类位，适应业务阶段性变化。</span></div>
+          </div>
+        </div>
+        <figure class="about-visual">
+          <ul class="flow">
+            <li><i>1</i>确定子域用途：内容、服务、区域或活动。</li>
+            <li><i>2</i>统一命名与解析：小写、短词、易读易记。</li>
+            <li><i>3</i>建立入口索引：在子域网登记分类与说明。</li>
+            <li><i>4</i>配置跳转与站点地图：避免重复收录。</li>
+            <li><i>5</i>定期巡检：清理失效入口，更新说明。</li>
+          </ul>
+          <figcaption>子域从规划到维护的五步示意，适用于多数中小型站点。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- DIRECTORY -->
+  <section id="directory" aria-labelledby="dirTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Subdomain Directory</p>
+        <h2 id="dirTitle">子域导航分类</h2>
+        <p>按用途筛选常用子域入口。分类标签可切换，点击卡片可查看对应说明要点。</p>
+      </div>
+      <div class="filters" role="group" aria-label="子域分类筛选">
+        <button class="chip" data-filter="all" aria-pressed="true">全部入口</button>
+        <button class="chip" data-filter="content" aria-pressed="false">内容栏目</button>
+        <button class="chip" data-filter="service" aria-pressed="false">服务平台</button>
+        <button class="chip" data-filter="region" aria-pressed="false">区域站点</button>
+        <button class="chip" data-filter="event" aria-pressed="false">活动专题</button>
+        <button class="chip" data-filter="tool" aria-pressed="false">工具与文档</button>
+      </div>
+      <div class="dir-grid" id="dirGrid">
+        <article class="dir-card" data-cat="content">
+          <span class="badge">内容栏目</span>
+          <h3>资讯子域</h3>
+          <p>承接行业动态与站内公告，采用固定栏目结构，首页以时间流展示，便于持续更新与归档。</p>
+          <div class="meta"><span>content</span><span>更新频率：每日</span></div>
+        </article>
+        <article class="dir-card" data-cat="content">
+          <span class="badge">内容栏目</span>
+          <h3>专题子域</h3>
+          <p>用于长期沉淀某一主题的深度内容，页面结构偏静态，强调目录与检索，适合阅读型访客。</p>
+          <div class="meta"><span>topic</span><span>更新频率：每周</span></div>
+        </article>
+        <article class="dir-card" data-cat="service">
+          <span class="badge">服务平台</span>
+          <h3>帮助与支持子域</h3>
+          <p>集中放置常见问题、操作说明与联系入口，减少主站咨询压力，内容需保持简洁可检索。</p>
+          <div class="meta"><span>support</span><span>更新频率：每月</span></div>
+        </article>
+        <article class="dir-card" data-cat="service">
+          <span class="badge">服务平台</span>
+          <h3>账户入口子域</h3>
+          <p>提供登录与个人中心页面，建议独立配置安全策略与跳转规则，避免与内容页混用路径。</p>
+          <div class="meta"><span>account</span><span>更新频率：按需</span></div>
+        </article>
+        <article class="dir-card" data-cat="region">
+          <span class="badge">区域站点</span>
+          <h3>城市子域</h3>
+          <p>面向不同城市的内容分发，页面应突出本地信息与联系方式，并保持与主站一致的品牌视觉。</p>
+          <div class="meta"><span>city</span><span>更新频率：每周</span></div>
+        </article>
+        <article class="dir-card" data-cat="region">
+          <span class="badge">区域站点</span>
+          <h3>多语言子域</h3>
+          <p>以语言代码区分的入口，注意配置 hreflang 与统一导航，避免不同语种页面互相竞争。</p>
+          <div class="meta"><span>lang</span><span>更新频率：按需</span></div>
+        </article>
+        <article class="dir-card" data-cat="event">
+          <span class="badge">活动专题</span>
+          <h3>限时活动子域</h3>
+          <p>短周期活动的独立入口，上线前完成站点地图与跳转配置，结束后及时归档或重定向。</p>
+          <div class="meta"><span>event</span><span>更新频率：活动期</span></div>
+        </article>
+        <article class="dir-card" data-cat="event">
+          <span class="badge">活动专题</span>
+          <h3>发布页子域</h3>
+          <p>用于新品或重要公告的集中展示，结构轻量、加载迅速，适合在多个渠道进行外链分发。</p>
+          <div class="meta"><span>launch</span><span>更新频率：按需</span></div>
+        </article>
+        <article class="dir-card" data-cat="tool">
+          <span class="badge">工具与文档</span>
+          <h3>文档子域</h3>
+          <p>承载规范、流程与接口说明，建议启用固定侧边目录与版本记录，方便长期引用与分享。</p>
+          <div class="meta"><span>docs</span><span>更新频率：每两周</span></div>
+        </article>
+        <article class="dir-card" data-cat="tool">
+          <span class="badge">工具与文档</span>
+          <h3>演示与测试子域</h3>
+          <p>用于功能预览与内部验证，应限制收录并加访问控制，避免与正式内容产生重复页面。</p>
+          <div class="meta"><span>demo</span><span>更新频率：按需</span></div>
+        </article>
+        <article class="dir-card" data-cat="content">
+          <span class="badge">内容栏目</span>
+          <h3>案例子域</h3>
+          <p>汇总实际应用案例，按行业与场景归类，图文并茂地说明子域结构如何落地，方便对照参考。</p>
+          <div class="meta"><span>case</span><span>更新频率：每两周</span></div>
+        </article>
+        <article class="dir-card" data-cat="tool">
+          <span class="badge">工具与文档</span>
+          <h3>状态子域</h3>
+          <p>对外说明服务可用性，页面需极简、可快速加载，并在异常恢复后保留完整记录，方便回查。</p>
+          <div class="meta"><span>status</span><span>更新频率：实时</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHTS -->
+  <section id="insights" aria-labelledby="insightTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Observations</p>
+        <h2 id="insightTitle">子域运营观察</h2>
+        <p>围绕子域的规划、收录与维护，我们整理了近期值得关注的实践方向。</p>
+      </div>
+      <div class="insight-grid">
+        <div class="article-list">
+          <article class="article">
+            <h3>子域越多越好吗：从入口成本说起</h3>
+            <p>每新增一个子域，就意味着多一份解析配置、多一份内容维护与多一条索引路径。小型站点在入口数量超过承载能力后，常出现更新滞后与说明缺失。更稳妥的做法是先收敛分类，再逐步拆分，让每个子域在上线前都有明确的负责人和更新节奏。</p>
+            <div class="tags"><span class="tag">子域规划</span><span class="tag">入口治理</span></div>
+          </article>
+          <article class="article">
+            <h3>移动端优先下的子域入口排序</h3>
+            <p>在窄屏设备上，访客能看到的入口数量有限。把高频入口放在靠前位置，并为低频入口提供折叠或搜索，是提升可用性的关键。子域网在导航排序上采用用途加使用频率的双重依据，避免仅按字母顺序排列造成的重要入口被埋没。</p>
+            <div class="tags"><span class="tag">移动适配</span><span class="tag">导航结构</span></div>
+          </article>
+          <article class="article">
+            <h3>活动子域的生命周期管理</h3>
+            <p>活动类子域天然具有时效性。上线前应确定内容边界与收录策略，活动结束后及时给出重定向或归档说明，而不是长期保留空白页面。一个清晰的生命周期规则，可以显著减少后续巡检时的工作量，也能避免访客进入过期入口。</p>
+            <div class="tags"><span class="tag">活动运营</span><span class="tag">归档规范</span></div>
+          </article>
+          <article class="article">
+            <h3>子域与主站的内容边界怎么划</h3>
+            <p>内容重叠是子域管理中最常见的问题。建议以主题为单位划分：主站负责品牌与总览，子域负责单一垂直主题，并保持标题与描述互不重复。边界清晰之后，站内链接可以更自然地在主站与子域之间形成回路，访客路径也更顺畅。</p>
+            <div class="tags"><span class="tag">内容边界</span><span class="tag">信息架构</span></div>
+          </article>
+        </div>
+        <aside class="side-panel" aria-labelledby="panelTitle">
+          <h3 id="panelTitle">子域巡检清单</h3>
+          <ol>
+            <li>命名是否统一小写且语义清晰</li>
+            <li>入口是否已在子域网登记分类</li>
+            <li>跳转规则是否与主站一致</li>
+            <li>站点地图是否独立并保持更新</li>
+            <li>失效入口是否已重定向或归档</li>
+            <li>说明文字是否与当前内容相符</li>
+          </ol>
+          <p class="hint">建议每季度执行一次完整巡检，重点核对新增与停用入口，保持索引与实际结构同步。</p>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE / FEATURES -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Management Guide</p>
+        <h2 id="guideTitle">子域管理指南：从规划到维护</h2>
+        <p>把复杂问题拆成可执行的步骤，这套方法适用于内容站、服务台与多地区品牌站点。</p>
+      </div>
+      <div class="feature-grid">
+        <div class="feature"><b>01</b><span>先定分类，再定子域，避免临时拼接前缀造成结构混乱。</span></div>
+        <div class="feature"><b>02</b><span>统一命名规则，短词优先，保持可读与可输入。</span></div>
+        <div class="feature"><b>03</b><span>为每个子域编写一句职责说明，减少跨部门理解偏差。</span></div>
+        <div class="feature"><b>04</b><span>建立入口索引表，与导航分类保持一一对应。</span></div>
+      </div>
+      <div class="about-grid" style="margin-top:34px">
+        <div class="about-text">
+          <p>在规划阶段，最容易被忽略的是<strong>命名的一致性</strong>。同一个站点里混用缩写、拼音与英文，会让后续维护变得困难。建议先确定一套前缀词表，再按照用途分配，确保新增子域时可以直接查表取名，而不是每次重新讨论。</p>
+          <p>进入维护阶段后，重点是<b>记录与复核</b>。子域网提供的分类导航可以充当轻量级的入口台账：每个入口记录用途、更新频率与归属标签。定期复核时，只需对照台账检查实际页面，即可快速发现失效或错配的入口。</p>
+          <p>此外，跳转策略需要与内容策略同步。活动结束、栏目合并或语言版本调整，都应及时更新重定向规则，避免访客停留在旧入口。把跳转规则写进巡检清单，可以显著降低遗漏概率。</p>
+        </div>
+        <div class="tool-card">
+          <h3>三步建立自己的子域台账</h3>
+          <p class="sub">不需要复杂工具，一张表格加一份清单即可启动。</p>
+          <ul class="mini-list">
+            <li><span class="dot" aria-hidden="true"></span>第一步：列出当前全部子域，标注用途与负责人</li>
+            <li><span class="dot g" aria-hidden="true"></span>第二步：统一命名与说明模板，形成可复制的条目</li>
+            <li><span class="dot" aria-hidden="true"></span>第三步：设定季度巡检时间，记录每次变更</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TOOL / INTERACTIVE -->
+  <section id="tool" aria-labelledby="toolTitle">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Interactive</p>
+        <h2 id="toolTitle">快速查找与收藏</h2>
+        <p>输入子域用途关键词，实时筛选上方导航条目；也可以收藏本页并复制链接分享给同事。</p>
+      </div>
+      <div class="tool-wrap">
+        <div class="tool-card">
+          <h3>子域用途检索</h3>
+          <p class="sub">例如输入“活动”“区域”“文档”“帮助”等关键词。</p>
+          <div class="search-box">
+            <label class="sr-only" for="searchInput">输入子域用途关键词</label>
+            <input type="search" id="searchInput" placeholder="输入关键词筛选子域入口" autocomplete="off">
+            <button class="btn btn-primary" type="button" id="searchBtn">筛选</button>
+          </div>
+          <p class="search-result" id="searchResult" role="status" aria-live="polite">当前显示全部 12 个子域入口。</p>
+          <div class="like-row">
+            <button class="action-btn" id="likeBtn" type="button" aria-pressed="false">
+              <span aria-hidden="true">👍</span> 有用 <span class="counter" id="likeCount">86</span>
+            </button>
+            <button class="action-btn fav" id="favBtn" type="button" aria-pressed="false">
+              <span aria-hidden="true">★</span> 收藏本页
+            </button>
+            <button class="action-btn" id="copyBtn" type="button">
+              <span aria-hidden="true">🔗</span> 复制链接
+            </button>
+          </div>
+        </div>
+        <div class="tool-card">
+          <h3>子域说明互动</h3>
+          <p class="sub">展开查看每类子域的说明要点，帮助你快速判断是否适用。</p>
+          <div class="faq" id="miniFaq">
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">内容栏目子域适合什么场景？<span class="ico" aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>当某一主题内容量稳定增长、更新频率较高，并且与主站总览有一定区分度时，可以拆分为独立子域。这样既能让栏目有清晰入口，也便于单独配置导航与归档。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">区域子域需要注意哪些一致性问题？<span class="ico" aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>区域子域应保持与主站一致的品牌视觉与基础导航，同时突出本地信息。不同区域的页面标题与描述要避免重复，必要时配置语言或地区标注，减少互相竞争。</p></div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-q" aria-expanded="false">活动子域结束后怎么处理？<span class="ico" aria-hidden="true">+</span></button>
+              <div class="faq-a"><p>活动结束后的子域不建议长期保留空白页。可以重定向到相关栏目，或在归档页面标注活动结束时间与后续入口，保持访客路径完整。</p></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head" style="text-align:center;margin-left:auto;margin-right:auto">
+        <p class="eyebrow">FAQ</p>
+        <h2 id="faqTitle">关于子域网的常见问题</h2>
+        <p>整理访客与站点管理者最常提出的疑问。</p>
+      </div>
+      <div class="faq" id="mainFaq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">188308.com子域网收录的是什么内容？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>本页收录的是子域组织相关的分类索引与方法来，包括内容栏目、服务平台、区域站点、活动专题与工具文档等入口类型，并对每类子域的用途和管理要点作简要说明，供站点运营者参考。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">什么情况下应该为栏目单独开设子域？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>当栏目内容稳定更新、主题相对独立、并且需要独立入口或独立导航时，可以考虑开设子域。如果内容规模较小或更新不稳定，先放在主站路径下更易维护，后续再评估拆分。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">子域数量增加会影响站点收录吗？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>数量本身不是问题，关键在于结构是否清晰、内容是否重复。若子域之间主题重叠、跳转混乱或页面长期空白，就会增加管理成本并影响收录质量。建议保持职责边界清晰并定期巡检。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">子域命名推荐使用中文还是英文？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>推荐以简短英文或稳定拼音作为前缀，统一使用小写，避免特殊字符。中文命名的可读性较好，但输入与分享便利性稍弱，适合作为页面标题而非前缀本身。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面中的收藏和点赞有什么作用？<span class="ico" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>点赞用于记录本页对访客是否有帮助，收藏便于下次快速回到本页。两者均为浏览器端状态，不会上传个人信息，你可以随时再次点击取消。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>188308.com子域网</h3>
+        <p>围绕子域导航、子域解析与入口维护展开的独立站点，记录可复用的组织方法与观察，帮助站点管理者建立清晰、可持续的子域结构。</p>
+      </div>
+      <div>
+        <h3>页内导航</h3>
+        <ul>
+          <li><a href="#about">关于子域</a></li>
+          <li><a href="#directory">子域导航</a></li>
+          <li><a href="#insights">运营观察</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>管理参考</h3>
+        <ul>
+          <li><a href="#guide">子域管理指南</a></li>
+          <li><a href="#tool">快速查找</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关键词索引</h3>
+        <ul>
+          <li><a href="#top">188308.com子域网</a></li>
+          <li><a href="#directory">子域导航</a></li>
+          <li><a href="#guide">子域管理</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 188308.com子域网 · 内容仅供子域结构规划参考</span>
+      <span>更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  "use strict";
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && mainNav.classList.contains('open')){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 分类筛选 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('.dir-card'));
+  var resultEl = document.getElementById('searchResult');
+  var activeFilter = 'all';
+  var searchTerm = '';
+
+  function applyFilters(){
+    var shown = 0;
+    cards.forEach(function(card){
+      var catMatch = (activeFilter === 'all' || card.getAttribute('data-cat') === activeFilter);
+      var text = (card.textContent || '').toLowerCase();
+      var termMatch = !searchTerm || text.indexOf(searchTerm) !== -1;
+      var visible = catMatch && termMatch;
+      card.classList.toggle('is-hidden', !visible);
+      if(visible) shown++;
+    });
+    if(resultEl){
+      var label = activeFilter === 'all' ? '全部分类' : '当前分类';
+      if(searchTerm){
+        resultEl.innerHTML = '关键词“<strong>' + escapeHtml(searchTerm) + '</strong>”匹配到 <strong>' + shown + '</strong> 个子域入口。';
+      }else{
+        resultEl.innerHTML = label + '下当前显示 <strong>' + shown + '</strong> 个子域入口。';
+      }
+    }
+  }
+  function escapeHtml(str){
+    return str.replace(/[&<>"']/g, function(c){
+      return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];
+    });
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilters();
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  function runSearch(){
+    searchTerm = (searchInput.value || '').trim().toLowerCase();
+    applyFilters();
+    if(searchTerm){
+      showToast(searchTerm ? '已按关键词筛选子域入口' : '已恢复全部入口');
+    }else{
+      showToast('已恢复全部子域入口');
+    }
+  }
+  searchBtn.addEventListener('click', runSearch);
+  searchInput.addEventListener('input', function(){
+    searchTerm = (searchInput.value || '').trim().toLowerCase();
+    applyFilters();
+  });
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runSearch(); }
+  });
+
+  /* 点赞 */
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    var n = parseInt(likeCount.textContent, 10) || 0;
+    likeCount.textContent = liked ? n + 1 : n - 1;
+    likeBtn.classList.toggle('on', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    showToast(liked ? '已记录：本页对你有帮助' : '已取消点赞');
+  });
+
+  /* 收藏 */
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('on', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.innerHTML = faved ? '<span aria-hidden="true">★</span> 已收藏' : '<span aria-hidden="true">★</span> 收藏本页';
+    showToast(faved ? '已收藏本页，可随时回来查看' : '已取消收藏');
+  });
+
+  /* 复制链接 */
+  var copyBtn = document.getElementById('copyBtn');
+  copyBtn.addEventListener('click', function(){
+    var url = window.location.href;
+    function done(){
+      copyBtn.classList.add('on');
+      showToast('链接已复制到剪贴板');
+      setTimeout(function(){ copyBtn.classList.remove('on'); }, 1600);
+    }
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(done).catch(function(){
+        fallbackCopy(url); done();
+      });
+    }else{
+      fallbackCopy(url); done();
+    }
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly','');
+    ta.style.position = 'fixed';
+    ta.style.opacity = '0';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  /* FAQ 折叠 */
+  function bindFaq(container){
+    if(!container) return;
+    var items = Array.prototype.slice.call(container.querySelectorAll('.faq-item'));
+    items.forEach(function(item){
+      var q = item.querySelector('.faq-q');
+      var a = item.querySelector('.faq-a');
+      if(!q || !a) return;
+      q.addEventListener('click', function(){
+        var isOpen = item.classList.contains('open');
+        if(isOpen){
+          item.classList.remove('open');
+          q.setAttribute('aria-expanded','false');
+          a.style.maxHeight = '0px';
+        }else{
+          item.classList.add('open');
+          q.setAttribute('aria-expanded','true');
+          a.style.maxHeight = a.scrollHeight + 'px';
+        }
+      });
+    });
+  }
+  bindFaq(document.getElementById('mainFaq'));
+  bindFaq(document.getElementById('miniFaq'));
+
+  /* 回到顶部 */
+  var backTop = document.getElementById('backTop');
+  function onScroll(){
+    if(window.scrollY > 480){
+      backTop.classList.add('show');
+    }else{
+      backTop.classList.remove('show');
+    }
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 导航高亮 */
+  var navLinks = Array.prototype.slice.call(document.querySelectorAll('.main-nav a'));
+  var sections = navLinks.map(function(a){
+    return document.querySelector(a.getAttribute('href'));
+  }).filter(Boolean);
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          var id = '#' + entry.target.id;
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === id);
+          });
+        }
+      });
+    }, {rootMargin:'-40% 0px -50% 0px', threshold:0});
+    sections.forEach(function(s){ io.observe(s); });
+  }
+
+  /* 图片加载失败兜底（本页使用文字视觉，保留规则） */
+  document.querySelectorAll('img').forEach(function(img){
+    img.addEventListener('error', function(){
+      img.alt = img.alt ? img.alt : '子域网示意图';
+      img.style.display = 'none';
+    });
+  });
+
+  onScroll();
+})();
+</script>
+</body>
+  </html>
